@@ -1,74 +1,63 @@
-<div align="center">
+# Hello World! 👋 I'm Asmitha Asam
 
-# 👋 Hi, I'm Asmitha
+**B.Tech CSE Student | Aspiring Software Developer**
 
-### 🎓 BTech CSE Student
-### 💻 Aspiring Software Developer
-### 🌱 Learning and improving every day
-### 🎯 Aiming to solve real-world problems
-
-</div>
+> I love learning, building projects and growing step by step.
 
 ---
 
-### 🛠️ Tech Stack
+### ✨ About Me
 
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45"/>
-</p>
+- 🎓 B.Tech Computer Science Student
+- 💻 Aspiring Software Developer
+- 🌱 Currently improving my coding and problem-solving skills
+- 💡 I like to build simple, useful projects
+- 🎯 My goal is to become a confident Software Developer
 
 ---
 
-### 📁 Featured Projects
+### 🧰 Tech Toolbox
 
-| Project | About |
-| :--- | :--- |
-| 📚 [Library Management System](https://github.com/asmitha_asam/library-management-system) | Library Management System |
-| 🎓 [Student Analytics](https://github.com/asmitha_asam/student-analytics) | Student Analytics Platform |
-| 💻 [More Projects](https://github.com/asmitha_asam?tab=repositories) | Explore my repositories |
-
----
-
-### 🔥 My GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=asmitha_asam&theme=tokyonight&hide_border=true" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-### 📊 GitHub Statistics
+### 🚀 Projects I Built
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=asmitha_asam&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+**📚 Library Management System**
+> A system to manage books, members and book issuing in a library.
+> 🔗 [View Project](https://github.com/asmitha_asam/library-management-system)
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmitha_asam&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**🎓 Student Analytics**
+> A project to analyze student data and understand performance in a simple way.
+> 🔗 [View Project](https://github.com/asmitha_asam/student-analytics)
 
----
-
-### 👀 Profile Visitors
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=asmitha_asam&color=purple&style=flat-square&label=PROFILE+VIEWS" />
-</p>
+**➡️ Want to see more?** [Check all my repositories](https://github.com/asmitha_asam?tab=repositories)
 
 ---
 
-### 🤝 Connect With Me
+### 📈 My GitHub Journey
 
-<p align="center">
-<a href="https://www.linkedin.com/in/asmitha_asam"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-blue?style=for-the-badge&logo=linkedin" /></a>
-<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/GMAIL-CONTACT-red?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/asmitha_asam"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-black?style=for-the-badge&logo=github" /></a>
-</p>
+[Asmitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=asmitha_asam&show_icons=true&theme=radical&hide_border=true)
+[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asmitha_asam&layout=compact&theme=radical&hide_border=true)
+[Streak](https://github-readme-streak-stats.herokuapp.com/?user=asmitha_asam&theme=radical&hide_border=true)
 
-<p align="center">⭐ Learning | Building | Growing 🚀</p>
+---
+
+### 🌸 Let's Connect
+
+- 💼 LinkedIn: Add your LinkedIn link here
+- 📧 Email: Add your email here
+- 🐙 GitHub: https://github.com/asmitha_asam
+
+---
+
+### 💭 My Thought
+
+> "Small steps every day make a big difference."
