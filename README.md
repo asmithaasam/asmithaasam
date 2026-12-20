@@ -25,14 +25,14 @@ I am a B.Tech Computer Science student with a strong interest in software develo
 
 ### 📊 GitHub Stats
 
-![Asmitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=asmitha_asam&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asmitha_asam&layout=compact&hide_border=true)
+[Asmitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=asmitha asam&show_icons=true&theme=default&hide_border=true)
+[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asmitha asam&layout=compact&hide_border=true)
 
 ---
 
 ### 📫 Connect With Me
 
-- **GitHub:** https://github.com/asmitha_asam
+- **GitHub:** https://github.com/asmitha asam
 - **LinkedIn:** Add your LinkedIn link here
 - **Email:** Add your email here
 
